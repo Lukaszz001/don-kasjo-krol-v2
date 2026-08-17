@@ -182,7 +182,74 @@ export default function Home() {
 
 
   
- 
+ {/* Baner – SlotsGem */}
+<div className="w-full bg-gradient-to-br from-[#2E1065] via-[#6B21A8] to-[#1E0A3C] rounded-3xl p-8 flex flex-col md:flex-row items-center gap-6 shadow-xl border border-purple-700/60 relative">
+
+  <div className="flex-shrink-0 flex flex-col items-center w-40">
+    <Image
+      src="/slotsgem.png"
+      alt="SlotsGem Logo"
+      width={200}
+      height={200}
+      className="mb-2"
+    />
+  </div>
+
+  <div className="flex-1 flex flex-col gap-2">
+    <div className="bg-[#1A082E]/80 rounded-xl px-4 py-2 text-center text-lg font-bold mb-2 text-white drop-shadow-[0_1px_4px_#A855F7cc]">
+      120% BONUS POWITALNY +125 FS
+    </div>
+
+    <div className="text-sm text-gray-100 mb-2">
+      <span className="font-bold">Największe plusy:</span>{" "}
+      120% do 2400 PLN i 125 darmowych spinów, 5950 PLN w pakiecie powitalnym.
+    </div>
+  </div>
+
+  <div className="flex flex-col gap-2 w-40 relative">
+
+    <span className="text-xs text-gray-300 text-center">
+      Kliknij, aby skopiować
+    </span>
+
+    <button
+      type="button"
+      className="bg-gradient-to-r from-[#581C87] via-[#7E22CE] to-[#4C1D95] cursor-pointer hover:from-[#4C1D95] hover:to-[#581C87] text-white rounded-full px-4 py-2 font-bold text-sm drop-shadow-[0_1px_4px_#A855F7cc] border border-white border-opacity-80 border-[1.5px] transition-all duration-300 w-full"
+      onClick={() => {
+        navigator.clipboard.writeText("KASJOWIN");
+
+        (window as any).gtag?.("event", "copy_code", {
+          code: "KASJOWIN",
+          banner: "SlotsGem",
+        });
+      }}
+    >
+      KOD: KASJOWIN
+    </button>
+
+    <a
+      href="https://mio.novarao.com/redirect.aspx?pid=107758&lpid=690&bid=1487"
+      className="group"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <button
+        type="button"
+        className="bg-gradient-to-r from-[#581C87] via-[#7E22CE] to-[#4C1D95] cursor-pointer hover:from-[#4C1D95] hover:to-[#581C87] text-white rounded-full px-4 py-2 font-bold text-sm drop-shadow-[0_1px_4px_#A855F7cc] border border-white border-opacity-80 border-[1.5px] transition-all duration-300 w-full"
+        onClick={() =>
+          (window as any).gtag?.("event", "external_click", {
+            link_url:
+              "https://mio.novarao.com/redirect.aspx?pid=107758&lpid=690&bid=1487",
+            banner: "SlotsGem",
+          })
+        }
+      >
+        Odbierz bonusy →
+      </button>
+    </a>
+
+  </div>
+</div>
 
 
 
