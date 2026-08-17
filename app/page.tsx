@@ -351,6 +351,63 @@ export default function Home() {
   </div>
 </div>
 
+{/* Baner – Coldbet */}
+<div className="w-full bg-gradient-to-br from-[#0C4A6E] via-[#38BDF8] to-[#075985] rounded-3xl p-8 flex flex-col md:flex-row items-center gap-6 shadow-xl border border-sky-400/60 relative">
+
+  <div className="flex-shrink-0 flex flex-col items-center w-40">
+    <Image
+      src="/cold.png"
+      alt="Coldbet Logo"
+      width={200}
+      height={200}
+      className="mb-2"
+    />
+  </div>
+
+  <div className="flex-1 flex flex-col gap-2">
+    <div className="bg-[#082F49]/80 rounded-xl px-4 py-2 text-center text-lg font-bold mb-2 text-white drop-shadow-[0_1px_4px_#7DD3FCcc]">
+      6300 PLN BONUS POWITALNY
+    </div>
+
+    <div className="text-sm text-gray-100 mb-2">
+      <span className="font-bold">Największe plusy:</span>{" "}
+      6300 PLN w pakiecie powitalnym, 450 PLN bonusu na Sport.
+    </div>
+  </div>
+
+  <div className="flex flex-col gap-2 w-40 relative">
+
+    <span className="text-xs text-gray-200 text-center">
+      Kliknij, aby skopiować
+    </span>
+
+    <button
+      type="button"
+      className="bg-gradient-to-r from-[#0369A1] via-[#0EA5E9] to-[#075985] cursor-pointer hover:from-[#075985] hover:to-[#0369A1] text-white rounded-full px-4 py-2 font-bold text-sm drop-shadow-[0_1px_4px_#7DD3FCcc] border border-white border-opacity-80 border-[1.5px] transition-all duration-300 w-full"
+      onClick={() => {
+        navigator.clipboard.writeText("KASJOWIN");
+      }}
+    >
+      KOD: KASJOWIN
+    </button>
+
+    <a
+      href="https://coldb2.com/Kasjowin"
+      className="group"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <button
+        type="button"
+        className="bg-gradient-to-r from-[#0369A1] via-[#0EA5E9] to-[#075985] cursor-pointer hover:from-[#075985] hover:to-[#0369A1] text-white rounded-full px-4 py-2 font-bold text-sm drop-shadow-[0_1px_4px_#7DD3FCcc] border border-white border-opacity-80 border-[1.5px] transition-all duration-300 w-full"
+      >
+        Odbierz bonusy →
+      </button>
+    </a>
+
+  </div>
+</div>
+  
 </div>
 </div>
 </section>
@@ -416,26 +473,7 @@ export default function Home() {
         </div>
       </section>
 
-        {/* Useful Instructions - row of cards with ribbons */}
-        <section className="w-full mb-12">
-  <h2 className="text-3xl font-extrabold mb-10 text-center">
-    Przydatne <span className="text-theme-red">Instrukcje</span>
-  </h2>
-  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 justify-items-center">
-    <a href="/spinbara-wplata" className="relative bg-gradient-to-br from-[#3a0a16] via-[#a8002f] to-[#1a1010] rounded-2xl p-6 flex flex-col items-start shadow-lg border border-[#a8002f]/60 transition hover:scale-[1.03]" style={{ textDecoration: 'none' }}>
-      <span className="absolute -top-3 left-4 bg-theme-red text-white text-xs font-bold px-3 py-1 rounded-full shadow">PORADNIK</span>
-      <span className="text-lg font-extrabold mb-2 text-white drop-shadow-[0_1px_4px_#a8002fcc]">Jak wpłacić pieniądze na kasyno Spinbara?</span>
-      <span className="text-gray-100 text-base">Praktyczny poradnik krok po kroku dotyczący wpłaty środków na Spinbara.</span>
-    </a>
-    <a href="/legiano-wplata" className="relative bg-gradient-to-br from-[#3a0a16] via-[#a8002f] to-[#1a1010] rounded-2xl p-6 flex flex-col items-start shadow-lg border border-[#a8002f]/60 transition hover:scale-[1.03]" style={{ textDecoration: 'none' }}>
-      <span className="absolute -top-3 left-4 bg-theme-red text-white text-xs font-bold px-3 py-1 rounded-full shadow">PORADNIK</span>
-      <span className="text-lg font-extrabold mb-2 text-white drop-shadow-[0_1px_4px_#a8002fcc]">Jak wpłacić pieniądze na kasyno Legiano?</span>
-      <span className="text-gray-100 text-base">Praktyczny poradnik krok po kroku dotyczący wpłaty środków na Legiano.</span>
-    </a>
-  </div>
-</section>
       
-
 
      {/* Footer */}
       <footer className="w-full max-w-7xl mx-auto text-center text-xs text-gray-500 py-6 border-t border-[#222] mt-8 px-4">
