@@ -251,7 +251,48 @@ export default function Home() {
   </div>
 </div>
 
+{/* Baner – Dudespin */}
+<div className="w-full bg-gradient-to-br from-[#713F12] via-[#CA8A04] to-[#422006] rounded-3xl p-8 flex flex-col md:flex-row items-center gap-6 shadow-xl border border-yellow-600/60 relative">
 
+  <div className="flex-shrink-0 flex flex-col items-center w-40">
+    <Image
+      src="/dude.png"
+      alt="Dudespin Logo"
+      width={200}
+      height={200}
+      className="mb-2"
+    />
+  </div>
+
+  <div className="flex-1 flex flex-col gap-2">
+    <div className="bg-[#2A1804]/80 rounded-xl px-4 py-2 text-center text-lg font-bold mb-2 text-white drop-shadow-[0_1px_4px_#FACC15cc]">
+      100% BONUS POWITALNY
+    </div>
+
+    <div className="text-sm text-gray-100 mb-2">
+      <span className="font-bold">Największe plusy:</span>{" "}
+      100% do 4500 PLN za pierwszy depozyt, 100% do 450 PLN na sport.
+    </div>
+  </div>
+
+  <div className="flex flex-col gap-2 w-40 relative">
+
+    <a
+      href="https://ddspn.lynmonkel.com/?mid=353195_2038029"
+      className="group"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <button
+        type="button"
+        className="bg-gradient-to-r from-[#A16207] via-[#EAB308] to-[#854D0E] cursor-pointer hover:from-[#854D0E] hover:to-[#A16207] text-white rounded-full px-4 py-2 font-bold text-sm drop-shadow-[0_1px_4px_#FACC15cc] border border-white border-opacity-80 border-[1.5px] transition-all duration-300 w-full"
+      >
+        Odbierz bonusy →
+      </button>
+    </a>
+
+  </div>
+</div>
 
 
 
