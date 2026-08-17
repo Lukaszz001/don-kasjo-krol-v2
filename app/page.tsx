@@ -117,20 +117,7 @@ export default function Home() {
       </button>
     </a>
 
-    {/* WAGER RACE BUTTON */}
-    <a href="/wager-race" className="w-full">
-      <button
-        type="button"
-        className="w-full mt-2 bg-white text-red-700 font-extrabold px-4 py-3 rounded-full shadow-xl border-2 border-red-200 hover:scale-105 transition"
-        onClick={() =>
-          (window as any).gtag?.("event", "wager_race_click", {
-            banner: "Stake",
-          })
-        }
-      >
-        🏁 WAGER RACE
-      </button>
-    </a>
+  
   </div>
 </div>
   
