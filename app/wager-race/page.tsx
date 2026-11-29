@@ -153,11 +153,9 @@ export default function WagerRacePage() {
         {/* HEADER */}
         <div className="text-center mb-10">
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-wide">
-            🏁 STAKE.COM WAGER RACE
+            🏁 STAKE.COM WAGER RACE - 29.11.2026 01:40
           </h1>
-          <p className="text-white/60 mt-2 text-sm md:text-base">
-            TOP 50 • KWOTY WAŻONE • NAGRODY DLA MIEJSC 1–21
-          </p>
+         
         </div>
 
         {/* PODIUM TOP 3 */}
